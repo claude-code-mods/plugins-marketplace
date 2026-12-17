@@ -14,13 +14,6 @@
       "onByDefault": true
     },
     {
-      "name": "paypal-desk",
-      "description": "A resident desk for PayPal merchants: a background module watches invoices, disputes and payments through PayPal's MCP server, a live dashboard shows them, and the agent works each case with your confirmation.",
-      "source": "./plugins/paypal-desk",
-      "category": "mods",
-      "betaOnly": true
-    },
-    {
       "name": "opencode-go",
       "description": "OpenCode Go subscription models in Velloc: the gateway's live model list, plan usage windows and the session header the gateway requires.",
       "source": "./plugins/opencode-go",

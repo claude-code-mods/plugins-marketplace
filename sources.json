@@ -11,16 +11,6 @@
       ]
     },
     {
-      "repo": "VellocLabs/Paypal-Desk-Mod",
-      "commit": "58712616fca2a76527df84e5c8ae8be0781cc951",
-      "plugins": [
-        {
-          "name": "paypal-desk",
-          "path": "."
-        }
-      ]
-    },
-    {
       "repo": "claude-code-mods/OpenCode-Go-Mod",
       "commit": "1e74e57b29c6ee3d3680ec9f08a2b62ba30e5d04",
       "plugins": [
