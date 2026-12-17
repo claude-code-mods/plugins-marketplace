@@ -32,7 +32,7 @@
     },
     {
       "repo": "VellocLabs/Insights-Mod",
-      "commit": "e93f731b0af3e112a93dd7647e1c09c981cf4b5c",
+      "commit": "b060c861a9e182fadc5e56492fd97ebe18592bef",
       "plugins": [
         {
           "name": "insights",
